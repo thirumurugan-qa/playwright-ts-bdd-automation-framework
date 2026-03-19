@@ -1,0 +1,25 @@
+{
+  "name": "playwright_demo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test:dev":"npx bddgen && npx playwright test --project=dev",
+    "report":"npx playwright show-report",
+    "allureReport": "allure serve allure-results"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/fs-extra": "^11.0.4",
+    "@types/node": "^25.5.0",
+    "allure-playwright": "^3.6.0",
+    "playwright-bdd": "^8.5.0"
+  },
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "fs-extra": "^11.3.4"
+  }
+}

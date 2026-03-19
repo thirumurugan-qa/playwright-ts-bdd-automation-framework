@@ -1,0 +1,2 @@
+[dotenv@17.3.1] injecting env (5) from env\.env.dev -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+[env] Loaded: E:\Playwright_demo\env\.env.dev
