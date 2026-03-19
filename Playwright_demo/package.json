@@ -4,8 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test:dev":"npx bddgen && npx playwright test --project=dev",
-    "report":"npx playwright show-report",
+    "test:dev": "npx bddgen && npx playwright test --project=dev",
+    "report": "npx playwright show-report",
     "allureReport": "allure serve allure-results"
   },
   "keywords": [],

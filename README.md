@@ -1,110 +1,167 @@
-![Playwright](https://img.shields.io/badge/Playwright-Automation-green)
-![TypeScript](https://img.shields.io/badge/TypeScript-Framework-blue)
-![BDD](https://img.shields.io/badge/BDD-Cucumber-yellow)
-
-
 # 🚀 Playwright + TypeScript + BDD Automation Framework
 
-## 📌 Overview
-This repository demonstrates a **scalable, enterprise-ready UI automation framework** built using:
-
-- 🎭 Playwright
-- 🟦 TypeScript
-- 🥒 BDD (playwright-bdd)
-- 📊 Allure Reporting
-
-Designed for **freelancing, real-world client projects, and CI/CD pipelines**.
+![Playwright](https://img.shields.io/badge/Playwright-Automation-green)
+![TypeScript](https://img.shields.io/badge/TypeScript-Framework-blue)
+![BDD](https://img.shields.io/badge/BDD-playwright--bdd-yellow)
+![Status](https://img.shields.io/badge/Status-Production--Ready-brightgreen)
 
 ---
 
-## 🧱 Framework Architecture
-tests/
-├── features/ # Gherkin feature files
-├── stepDefinitions/ # Step definitions
-├── pages/ # Page Object Model
-├── fixtures/ # Custom fixtures (Playwright)
-├── helper/ # Utility functions
-├── config/ # Env loader
-├── teardown/ # Allure report generation
+## 💼 Real-World Use Case
+
+This framework automates **end-to-end testing for modern web applications**, including:
+
+- 🛒 E-commerce workflows (Login → Cart → Checkout)
+- 🔐 Role-based authentication
+- 📦 Order validation and confirmation
+- 🔄 Regression and smoke testing
+
+✔ Reduces manual effort  
+✔ Improves release confidence  
+✔ Supports CI/CD pipelines
+
+---
+
+## 🧱 Architecture
+
+Feature Files (Gherkin)
+↓
+Step Definitions (BDD)
+↓
+PageFactory (Object Manager)
+↓
+Page Objects (POM)
+↓
+Playwright Engine
 
 ---
 
 ## 🔥 Key Features
 
-- ✅ BDD with Gherkin syntax
+- ✅ BDD with Gherkin (playwright-bdd)
 - ✅ Page Object Model (POM)
-- ✅ PageFactory (Object Manager)
+- ✅ PageFactory design pattern
 - ✅ Custom Fixtures (Playwright best practice)
-- ✅ Multi-environment support (dev, sqa)
-- ✅ Allure Reporting
-- ✅ Environment-based config
-- ✅ Scalable and reusable design
+- ✅ Multi-environment support (dev/sqa)
+- ✅ Allure Reporting + HTML Reports
+- ✅ Scalable & reusable framework
+- ✅ Clean and maintainable code
 
 ---
 
-## 🌍 Environment Setup
+## 🧪 End-to-End Test Scenario
 
-Create `.env` file inside `env/`:
+Scenario: User completes checkout flow
+
+Given User is logged in
+When User adds product to cart
+And User completes checkout
+Then Order should be successful
+
+---
+
+## 📊 Test Execution Reports
+
+### ▶️ Playwright HTML Report
+
+![Playwright Report](./screenshots/playwright-report.png)
+
+---
+
+### 📈 Allure Report
+
+![Allure Report](./screenshots/allure-report.png)
+
+---
+
+### 🖥️ Test Execution
+
+![Execution](./screenshots/test-run.png)
+
+---
+
+## 🌍 Environment Configuration
+
+Located in:
+env/.env.dev
+Example:
 
 BASE_URL=https://www.saucedemo.com/
 
 STANDARD_USERNAME=standard_user
 STANDARD_PASSWORD=secret_sauce
 
-
 ---
 
 ## ▶️ How to Run Tests
 
-### Install dependencies
+### 1️⃣ Install dependencies
 
 npm install
 
-### Generate BDD tests
+### 2️⃣ Generate BDD tests
 
 npx bddgen
 
-### Run tests
+### 3️⃣ Run tests
 
 npm run test:dev
 
 ---
 
-## 📊 Reporting
+## 📊 View Reports
 
-### View Playwright HTML report
+### Playwright HTML Report
 
 npm run report
 
-### View Allure report
+### Allure Report
 
 npm run allureReport
 
 ---
 
-## 🧪 Sample Scenario
+## 🏷️ Tags Strategy
 
-Scenario: User login and validate landing page
-Given User is logged in with "standard_user"
-Then user should be on products page
+- `@smoke` → Critical tests
+- `@regression` → Full test suite
+- `@checkout` → Business flow
 
 ---
 
-## 💼 Freelancing Use Cases
+## 💡 Why This Framework?
 
-This framework is suitable for:
+- Designed for **real-world automation projects**
+- Supports **scalable test architecture**
+- Easy maintenance using **Page Object Model**
+- BDD improves collaboration between QA & Business
+- Ready for **CI/CD integration**
 
-- UI automation projects
-- Regression testing
-- E-commerce testing
-- Enterprise web apps
-- CI/CD pipeline integration
+---
+
+## ⚙️ Tech Stack
+
+- 🎭 Playwright
+- 🟦 TypeScript
+- 🥒 playwright-bdd
+- 📊 Allure Reporting
+- ⚙️ Node.js
+
+---
+
+## 💼 Services I Offer
+
+- UI Automation (Playwright, Selenium)
+- API Testing
+- BDD Framework Design
+- CI/CD Integration
+- Test Strategy Consulting
 
 ---
 
 ## 👨‍💻 Author
 
-**Thirumurugan N**
-Automation Engineer (C# + Playwright + BDD)
+**Thirumurugan N**  
+Automation Engineer | Playwright | C# | BDD Specialist
 
 ---

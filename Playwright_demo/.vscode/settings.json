@@ -1,0 +1,9 @@
+{
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": true,
+    "cucumber.features":["tests/features/**.feature"],
+    "cucumber.glue":["tests/stepDefinitions/**.steps.ts"],
+    "[cucumber]":{
+        "editor.defaultFormatter": "CucumberOpen.cucumber-official"
+    }
+}
