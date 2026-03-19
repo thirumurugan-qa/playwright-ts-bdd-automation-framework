@@ -1,0 +1,2 @@
+[dotenv@17.3.1] injecting env (5) from env\.env.dev -- tip: ⚡️ secrets for agents: https://dotenvx.com/as2
+[env] Loaded: C:\Playwright\playwright-ts-bdd-automation-framework\Playwright_demo\env\.env.dev

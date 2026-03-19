@@ -1,3 +1,5 @@
+![CI](https://github.com/thirumurugan-qa/playwright-ts-bdd-automation-framework/actions/workflows/playwright.yml/badge.svg)
+
 # 🚀 Playwright + TypeScript + BDD Automation Framework
 
 ![Playwright](https://img.shields.io/badge/Playwright-Automation-green)

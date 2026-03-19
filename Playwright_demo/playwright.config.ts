@@ -34,7 +34,7 @@ export default defineConfig({
         ...selected,
         trace: "retain-on-failure",
         screenshot: "only-on-failure",
-        video: "off",
+        video: "on",
       },
     },
     {
